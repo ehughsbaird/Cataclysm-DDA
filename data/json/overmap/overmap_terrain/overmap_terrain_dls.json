@@ -15,5 +15,112 @@
     "sym": "~",
     "color": "red",
     "see_cost": "none"
+  },
+  {
+    "type": "overmap_terrain",
+    "vision_levels": "default",
+    "see_cost": "none",
+    "name": "level",
+    "abstract": "level",
+    "uniform_terrain": "t_soil",
+    "flags": [ "NO_ROTATE" ]
+  },
+  {
+    "type": "overmap_terrain",
+    "copy-from": "level",
+    "id": "0",
+    "sym": "0",
+    "color": "blue"
+  },
+  {
+    "type": "overmap_terrain",
+    "copy-from": "level",
+    "id": "1",
+    "sym": "1",
+    "color": "light_blue"
+  },
+  {
+    "type": "overmap_terrain",
+    "copy-from": "level",
+    "id": "2",
+    "sym": "2",
+    "color": "light_cyan"
+  },
+  {
+    "type": "overmap_terrain",
+    "copy-from": "level",
+    "id": "3",
+    "sym": "3",
+    "color": "cyan"
+  },
+  {
+    "type": "overmap_terrain",
+    "copy-from": "level",
+    "id": "4",
+    "sym": "4",
+    "color": "green"
+  },
+  {
+    "type": "overmap_terrain",
+    "copy-from": "level",
+    "id": "5",
+    "sym": "5",
+    "color": "light_green"
+  },
+  {
+    "type": "overmap_terrain",
+    "copy-from": "level",
+    "id": "6",
+    "sym": "6",
+    "color": "brown"
+  },
+  {
+    "type": "overmap_terrain",
+    "copy-from": "level",
+    "id": "7",
+    "sym": "7",
+    "color": "yellow"
+  },
+  {
+    "type": "overmap_terrain",
+    "copy-from": "level",
+    "id": "8",
+    "sym": "8",
+    "color": "red"
+  },
+  {
+    "type": "overmap_terrain",
+    "copy-from": "level",
+    "id": "9",
+    "sym": "9",
+    "color": "light_red"
+  },
+  {
+    "type": "overmap_terrain",
+    "copy-from": "level",
+    "id": "A",
+    "sym": "A",
+    "color": "red"
+  },
+  {
+    "type": "overmap_terrain",
+    "copy-from": "level",
+    "id": "B",
+    "sym": "B",
+    "color": "pink"
+  },
+  {
+    "type": "overmap_terrain",
+    "copy-from": "level",
+    "id": "C",
+    "sym": "C",
+    "color": "magenta"
+  },
+  {
+    "type": "overmap_terrain",
+    "copy-from": "level",
+    "id": "D",
+    "sym": "D",
+    "color": "white"
   }
 ]

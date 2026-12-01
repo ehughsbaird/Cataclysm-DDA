@@ -240,6 +240,8 @@ void overmap_sidebar::draw_tile_info()
             }
             draw_sidebar_text( vision_level_string, c_light_gray );
         }
+        draw_sidebar_text( string_format( _( "Height: %g" ), overmap_buffer.height_of( cursor_pos.xy() ) ),
+                           c_white );
     } else {
         const oter_t &ter = oter_unexplored.obj();
 

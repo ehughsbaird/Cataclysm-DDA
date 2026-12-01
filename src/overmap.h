@@ -521,6 +521,8 @@ class overmap
         void add_extra_note( const tripoint_om_omt &p, bool force_add = false );
         void delete_extra( const tripoint_om_omt &p );
 
+        double height_of( const point_om_omt &p ) const;
+
         /**
          * Access cache of map data for agents operating at overmap scale.
          */

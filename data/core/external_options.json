@@ -1,6 +1,66 @@
 [
   {
     "type": "EXTERNAL_OPTION",
+    "name": "MAX_OM_SIGHT",
+    "stype": "int",
+    "value": 120
+  },
+  {
+    "type": "EXTERNAL_OPTION",
+    "name": "OMT_HEIGHTMAP_SCALE",
+    "stype": "float",
+    "value": 50.0
+  },
+  {
+    "type": "EXTERNAL_OPTION",
+    "name": "OM_FULL_THRESH",
+    "stype": "float",
+    "value": 0.9
+  },
+  {
+    "type": "EXTERNAL_OPTION",
+    "name": "OM_DETAILS_THRESH",
+    "stype": "float",
+    "value": 0.75
+  },
+  {
+    "type": "EXTERNAL_OPTION",
+    "name": "OM_OUTLINES_THRESH",
+    "stype": "float",
+    "value": 0.5
+  },
+  {
+    "type": "EXTERNAL_OPTION",
+    "name": "OM_VAGUE_THRESH",
+    "stype": "float",
+    "value": 0.16
+  },
+  {
+    "type": "EXTERNAL_OPTION",
+    "name": "OM_FULL_DIST",
+    "stype": "int",
+    "value": 5
+  },
+  {
+    "type": "EXTERNAL_OPTION",
+    "name": "OM_DETAILS_DIST",
+    "stype": "int",
+    "value": 20
+  },
+  {
+    "type": "EXTERNAL_OPTION",
+    "name": "OM_OUTLINES_DIST",
+    "stype": "int",
+    "value": 9999
+  },
+  {
+    "type": "EXTERNAL_OPTION",
+    "name": "OM_VAGUE_DIST",
+    "stype": "int",
+    "value": 9999
+  },
+  {
+    "type": "EXTERNAL_OPTION",
     "name": "COMBAT_SPEED_MODIFIER",
     "//": "Multiplicatively mitigates weary maluses. Bigger is faster. 2 is twice as fast, to a max of your non-weary speed.",
     "stype": "float",

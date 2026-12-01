@@ -1248,6 +1248,7 @@ bool Character::overmap_los( const tripoint_abs_omt &omt, int sight_points ) con
 
 int Character::overmap_sight_range( float light_level ) const
 {
+    return 8;
     // How many map tiles I can see given the light??
     int sight = sight_range( light_level );
     // What are these doing???
@@ -1282,6 +1283,7 @@ int Character::overmap_sight_range( float light_level ) const
 
 int Character::overmap_modified_sight_range( float light_level ) const
 {
+    return 8;
     int sight = overmap_sight_range( light_level );
 
     // The higher up you are, the farther you can see.

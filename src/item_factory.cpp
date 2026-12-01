@@ -2078,6 +2078,7 @@ void Item_factory::init()
     add_iuse( "EBOOKSAVE", &iuse::ebooksave );
     add_iuse( "EMF_PASSIVE_ON", &iuse::emf_passive_on );
     add_iuse( "EXISTING_DIMENSION_TRAVEL", &iuse::existing_dimension_travel );
+    add_iuse( "REVEAL_OMS", &iuse::reveal_oms );
     add_iuse( "EXTINGUISHER", &iuse::extinguisher );
     add_iuse( "EYEDROPS", &iuse::eyedrops );
     add_iuse( "FILL_PIT", &iuse::fill_pit );

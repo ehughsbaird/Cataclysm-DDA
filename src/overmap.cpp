@@ -756,6 +756,16 @@ std::vector<point_abs_omt> overmap::find_extras( const int z, const std::string 
     return extra_locations;
 }
 
+double overmap::height_of( const point_om_omt &p ) const
+{
+    const om_noise::om_noise_layer_lake noise( global_base_point(), g->get_seed() );
+    const region_settings_lake &settings_lake = settings->get_settings_lake();
+    double lake_floor = settings_lake.noise_threshold_lake;
+
+    double height = noise.noise_at( p ) - lake_floor;
+    return std::max( -height, 0.0 ) * get_option<float>( "OMT_HEIGHTMAP_SCALE" );
+}
+
 std::optional<mapgen_arguments> overmap::get_existing_omt_stack_arguments(
     const point_abs_omt &p ) const
 {

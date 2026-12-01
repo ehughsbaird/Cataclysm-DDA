@@ -198,6 +198,19 @@
     ]
   },
   {
+    "id": "debug_vision_tool",
+    "type": "ITEM",
+    "category": "tools",
+    "name": { "str": "debug fractal binoculars" },
+    "description": "Examine the overmap at speed.",
+    "weight": "100 g",
+    "volume": "80 ml",
+    "material": [ "plastic" ],
+    "symbol": ";",
+    "color": "red",
+    "use_action": [ "REVEAL_OMS" ]
+  },
+  {
     "id": "debug_weather_check",
     "type": "ITEM",
     "subtypes": [ "TOOL" ],

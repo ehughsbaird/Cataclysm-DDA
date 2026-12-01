@@ -216,6 +216,7 @@ std::optional<int> post_up( Character *, item_location &, const tripoint_bub_ms 
 // DEBUG
 std::optional<int> existing_dimension_travel( Character *, item_location &,
         const tripoint_bub_ms & );
+std::optional<int> reveal_oms( Character *, item_location &, const tripoint_bub_ms & );
 
 // Helper functions for other iuse functions
 void cut_log_into_planks( Character & );

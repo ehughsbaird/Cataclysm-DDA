@@ -283,6 +283,12 @@ const region_settings &overmapbuffer::get_settings( const tripoint_abs_omt &p )
     return *get_overmap_region( project_to<coords::om>( p ) );
 }
 
+double overmapbuffer::height_of( const point_abs_omt &p )
+{
+    overmap_with_local_coords om_loc = get_om_global( tripoint_abs_omt( p, 0 ) );
+    return om_loc.om->height_of( om_loc.local.xy() );
+}
+
 void overmapbuffer::add_note( const tripoint_abs_omt &p, const std::string &message )
 {
     overmap_with_local_coords om_loc = get_om_global( p );
